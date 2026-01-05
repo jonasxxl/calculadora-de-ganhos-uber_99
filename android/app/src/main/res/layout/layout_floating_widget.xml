@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root_container"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:background="@android:color/transparent">
+
+    <RelativeLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+
+        <!-- Expanded Menu (Vertical List above the main button) -->
+        <LinearLayout
+            android:id="@+id/expanded_menu"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_centerHorizontal="true"
+            android:layout_above="@id/main_btn_holder"
+            android:layout_marginBottom="8dp"
+            android:visibility="gone">
+
+            <!-- 1. Camera -->
+            <ImageView
+                android:id="@+id/btn_camera"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_marginBottom="8dp"
+                android:background="@drawable/floating_bg"
+                android:padding="12dp"
+                android:src="@android:drawable/ic_menu_camera" />
+
+            <!-- 2. Semaphore -->
+            <ImageView
+                android:id="@+id/btn_semaphore"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_marginBottom="8dp"
+                android:background="@drawable/floating_bg"
+                android:padding="12dp"
+                android:src="@android:drawable/ic_menu_edit" />
+
+            <!-- 3. Trip History -->
+            <ImageView
+                android:id="@+id/btn_history"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_marginBottom="8dp"
+                android:background="@drawable/floating_bg"
+                android:padding="12dp"
+                android:src="@android:drawable/ic_menu_recent_history" />
+
+            <!-- 4. Video History -->
+            <ImageView
+                android:id="@+id/btn_video"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_marginBottom="8dp"
+                android:background="@drawable/floating_bg"
+                android:padding="12dp"
+                android:src="@android:drawable/ic_menu_slideshow" />
+
+        </LinearLayout>
+
+        <!-- Analysis Card (Shows the Semaphore data) -->
+        <LinearLayout
+            android:id="@+id/analysis_card"
+            android:layout_width="140dp"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:layout_toRightOf="@id/main_btn_holder"
+            android:layout_marginLeft="-10dp"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/floating_card_bg"
+            android:orientation="vertical"
+            android:padding="10dp"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/tv_trip_value"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="R$ 0,00"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/tv_profit_km"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="R$ 0,00 / km"
+                android:textColor="#38F704"
+                android:textStyle="bold"
+                android:textSize="12sp" />
+
+            <TextView
+                android:id="@+id/tv_profit_min"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="R$ 0,00 / min"
+                android:textColor="#2196F3"
+                android:textStyle="bold"
+                android:textSize="12sp" />
+
+            <TextView
+                android:id="@+id/tv_passenger_rating"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="★ 0.0"
+                android:textColor="#FFA000"
+                android:textSize="10sp" />
+
+        </LinearLayout>
+
+        <!-- Main Button Holder -->
+        <RelativeLayout
+            android:id="@+id/main_btn_holder"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:layout_alignParentBottom="true"
+            android:background="@drawable/floating_bg"
+            android:padding="12dp"
+            android:elevation="10dp">
+
+            <ImageView
+                android:id="@+id/floating_img"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/kadu_logo"
+                android:scaleType="centerInside" />
+
+            <ImageView
+                android:id="@+id/close_btn"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:layout_alignParentTop="true"
+                android:layout_alignParentRight="true"
+                android:src="@android:drawable/ic_menu_close_clear_cancel"
+                android:padding="2dp"
+                android:background="@android:color/white"
+                android:visibility="gone" />
+
+        </RelativeLayout>
+    </RelativeLayout>
+</FrameLayout>

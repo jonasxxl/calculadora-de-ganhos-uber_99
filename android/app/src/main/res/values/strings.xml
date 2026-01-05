@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">CalculadoraGanhos</string>
+    <string name="title_activity_main">CalculadoraGanhos</string>
+    <string name="package_name">com.calculadora.ganhos</string>
+    <string name="custom_url_scheme">com.calculadora.ganhos</string>
+    <string name="accessibility_service_description">Necessário para ler informações de corridas da Uber e 99 em tempo real.</string>
+</resources>

@@ -1,0 +1,7 @@
+{
+  "name": "Calculadora de Ganhos Uber/99",
+  "description": "Um aplicativo que utiliza IA para analisar screenshots de ofertas de viagem da Uber e 99, calculando a lucratividade e ajudando motoristas a decidirem se aceitam a corrida.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
